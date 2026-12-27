@@ -2,7 +2,7 @@
 
 I build **DeepSeek Harness (DSH)** plugins — the memory, knowledge, notes and tooling that let an AI agent keep working beside you over time.
 
-At **鲸润科技 (Jingrun Technology)** we apply AI in real businesses: agents, digitalization and machine vision.
+At **鲸润科技** we apply AI in real businesses: agents, digitalization and machine vision.
 
 [Website](https://www.jraitech.com/) · [简体中文](README.zh.md)
 
